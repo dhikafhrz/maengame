@@ -1,0 +1,197 @@
+/* Import Font */
+body {
+    font-family: 'Poppins', sans-serif;
+    color: white;
+    background-color: #12121e; /* Warna fallback jika vanta gagal load */
+    text-align: center;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+/* Vanta.js background setup */
+#vanta-bg {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0; /* Ubah z-index agar konten bisa di-klik */
+}
+
+/* Konten utama */
+header, section {
+    position: relative;
+    z-index: 1;
+    padding: 80px 20px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+header {
+    padding-top: 60px;
+    padding-bottom: 60px;
+}
+
+/* Style untuk Foto Profil */
+.profile-picture-container {
+    width: 150px;
+    height: 150px;
+    margin: 0 auto 30px auto; /* Memberi jarak ke bawah */
+    border-radius: 50%; /* Membuat gambar menjadi bulat */
+    overflow: hidden; /* Menyembunyikan bagian gambar yg keluar dari lingkaran */
+    border: 5px solid #3f8eff; /* Memberi bingkai warna biru */
+    box-shadow: 0 0 20px rgba(63, 142, 255, 0.5); /* Memberi efek glow */
+}
+
+.profile-picture-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Memastikan gambar memenuhi lingkaran tanpa distorsi */
+}
+
+h1 {
+    font-size: 3rem;
+    margin: 0;
+}
+
+h2 {
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+    color: #3f8eff;
+}
+
+/* Grid untuk Proyek */
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    text-align: left;
+}
+
+.project-card {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 15px;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.project-card img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    display: block;
+}
+
+.project-card:hover {
+    transform: translateY(-10px);
+}
+
+.project-card img {
+    width: 100%;
+    height: auto;
+}
+
+.project-card h3 {
+    margin: 20px;
+    color: #f0f0f0;
+}
+
+.project-card p {
+    margin: 0 20px 20px 20px;
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: #ccc;
+}
+
+/* === STYLE UNTUK TIMELINE (PENGALAMAN & PENDIDIKAN) === */
+
+.timeline {
+    position: relative;
+    max-width: 750px;
+    margin: 0 auto;
+    padding-left: 20px; /* Ruang untuk garis dan titik */
+    text-align: left; /* Konten di dalam timeline rata kiri */
+}
+
+/* Garis vertikal pada timeline */
+.timeline::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 10px;
+    bottom: 10px;
+    width: 3px;
+    background-color: #3f8eff;
+    border-radius: 3px;
+}
+
+.timeline-item {
+    position: relative;
+    margin-bottom: 50px; /* Jarak antar item */
+    padding-left: 30px; /* Jarak dari garis timeline */
+}
+
+/* Titik pada timeline */
+.timeline-item::before {
+    content: '';
+    position: absolute;
+    left: -11px; /* Posisi titik di atas garis */
+    top: 5px;
+    width: 25px;
+    height: 25px;
+    background-color: #12121e; /* Warna sama dengan background */
+    border: 3px solid #3f8eff;
+    border-radius: 50%;
+    z-index: 1;
+}
+
+.timeline-item h3 {
+    font-size: 1.5rem;
+    margin: 0;
+    color: #f0f0f0;
+}
+
+.timeline-item h4 {
+    font-size: 1rem;
+    font-weight: 400;
+    color: #ccc;
+    margin: 5px 0 15px 0;
+}
+
+.timeline-item ul {
+    padding-left: 20px;
+}
+
+.timeline-item ul li, .timeline-item p {
+    color: #ccc;
+    line-height: 1.6;
+}
+
+/* === STYLE UNTUK BAGIAN KEAHLIAN YANG BARU === */
+
+.skill-category {
+    margin-bottom: 40px;
+}
+
+.skill-category h3 {
+    font-size: 1.5rem;
+    color: #f0f0f0;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* (Tidak perlu menambah style untuk .skills-container dan span karena sudah ada sebelumnya) */
+
+/* Playground SVG background */
+#playground-bg {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: 0;
+    pointer-events: none;
+    overflow: hidden;
+}

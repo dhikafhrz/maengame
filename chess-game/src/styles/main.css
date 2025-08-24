@@ -1,0 +1,51 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+#chessboard {
+    display: grid;
+    grid-template-columns: repeat(8, 60px);
+    grid-template-rows: repeat(8, 60px);
+    gap: 0;
+    margin: 20px auto;
+    width: 480px;
+    border: 4px solid #333;
+}
+
+.square {
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 32px;
+    cursor: pointer;
+    user-select: none;
+}
+
+.white {
+    background-color: #f0d9b5;
+}
+
+.black {
+    background-color: #b58863;
+}
+
+.selected {
+    outline: 3px solid #2196f3;
+}
+
+.move {
+    background-color: #90caf9 !important;
+}
+
+#status {
+    font-size: 1.2em;
+    margin-bottom: 10px;
+    min-height: 24px;
+}
+
+.check {
+    outline: 3px solid #e53935 !important;
+}

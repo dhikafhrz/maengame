@@ -1,0 +1,82 @@
+body {
+    background: linear-gradient(135deg, #90caf9 0%, #f48fb1 100%);
+    min-height: 100vh;
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+.container {
+    max-width: 340px;
+    margin: 40px auto;
+    padding: 24px 18px 18px 18px;
+    background: #fff;
+    border-radius: 18px;
+    box-shadow: 0 6px 24px rgba(0,0,0,0.12);
+    text-align: center;
+}
+
+h1 {
+    color: #1976d2;
+    margin-bottom: 12px;
+    letter-spacing: 1px;
+}
+
+.scoreboard {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 12px;
+    font-size: 1.1em;
+    color: #1976d2;
+}
+
+#game-area {
+    position: relative;
+    display: inline-block;
+}
+
+#tetris {
+    background: #222;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(33,150,243,0.12);
+    display: block;
+    margin: 0 auto;
+}
+
+#game-over {
+    position: absolute;
+    top: 80px;
+    left: 0;
+    width: 100%;
+    background: rgba(255,255,255,0.95);
+    border-radius: 8px;
+    padding: 32px 0;
+    text-align: center;
+    z-index: 2;
+    box-shadow: 0 2px 8px rgba(33,150,243,0.12);
+}
+
+#game-over.hidden {
+    display: none;
+}
+
+#restartBtn {
+    background: #1976d2;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 18px;
+    font-size: 1em;
+    cursor: pointer;
+    margin-top: 12px;
+    transition: background 0.2s;
+}
+
+#restartBtn:hover {
+    background: #d81b60;
+}
+
+.controls {
+    margin-top: 18px;
+    color: #333;
+    font-size: 0.95em;
+}

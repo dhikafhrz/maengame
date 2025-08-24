@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Gunting Batu Kertas</title>
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Gunting Batu Kertas</h1>
+        <div id="scoreboard">
+            <div class="score">
+                <span>Kamu</span>
+                <span id="playerScore">0</span>
+            </div>
+            <div class="score">
+                <span>Komputer</span>
+                <span id="computerScore">0</span>
+            </div>
+        </div>
+        <div id="choices">
+            <button class="choice" data-choice="gunting">✌️<br>Gunting</button>
+            <button class="choice" data-choice="batu">✊<br>Batu</button>
+            <button class="choice" data-choice="kertas">🖐️<br>Kertas</button>
+        </div>
+        <div id="result"></div>
+        <button id="resetBtn">Reset Skor</button>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>
